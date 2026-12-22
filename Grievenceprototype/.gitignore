@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+media/
+staticfiles/
+node_modules/
+frontend/dist/
+statement_6/
+statement_6.zip
+backend/apps/complaints/data/statement_6_profile.json
+.DS_Store

@@ -1,0 +1,39 @@
+text,intent
+"No electricity in our area since morning",supply_outage
+"Current nahi aa raha hai subah se",supply_outage
+"Amara sahi re sakalu current nahi",supply_outage
+"Phase fuse blown out on street pole",supply_outage
+"Light kat gaya hai 4 ghante se",supply_outage
+"Bijuli nahi raati ru",supply_outage
+"Service wire disconnected from pole",supply_outage
+"Transformer burnt near market square",equipment_failure
+"DTR blast ho gaya hai colony mein",equipment_failure
+"Amara village transformer podi jaichi",equipment_failure
+"11kv feeder breakdown in our block",equipment_failure
+"Transformer oil leaking and sparking",equipment_failure
+"Very low voltage AC and fridge not working",power_quality
+"Voltage bahut kam aa raha hai bulb dim jal raha hai",power_quality
+"Bahut low voltage rahuchi fan buluni",power_quality
+"Heavy voltage fluctuation damaging appliances",power_quality
+"Meter display is completely blank",metering_issue
+"Bijli ka meter jal gaya hai",metering_issue
+"Meter podi jaichi reading dekha jauni",metering_issue
+"Meter running very fast even when switches are off",metering_issue
+"Meter stopped rotating since last two months",metering_issue
+"Received huge electricity bill of 15000 rupees",billing_dispute
+"Is mahine bill bahut zyada aaya hai",billing_dispute
+"Bill bahut besi asichi meter reading thik nahi",billing_dispute
+"Average bill generated without taking meter reading",billing_dispute
+"Paid last month bill but arrears still showing",billing_dispute
+"Applied for new domestic electricity connection",new_connection
+"Naya bijli connection chahiye ghar ke liye",new_connection
+"Nua domestic connection pain apply karithili",new_connection
+"Need load enhancement from 2kw to 5kw",new_connection
+"Wrong vigilance penalty bill under section 126",theft_assessment
+"Chori ka jhootha fine laga diya hai",theft_assessment
+"Vigilance team galat assessment bill deichanti",theft_assessment
+"Dispute against provisional theft assessment order",theft_assessment
+"Live electric wire snapped and lying on road",safety_hazard
+"Khamba mein current aa raha hai sparking ho rahi hai",safety_hazard
+"Rasta upare electric tar chhindi padichi",safety_hazard
+"Low hanging high tension wire touching tree branches",safety_hazard

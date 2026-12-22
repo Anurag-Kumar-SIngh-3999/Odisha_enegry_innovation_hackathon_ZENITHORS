@@ -1,0 +1,12 @@
+{
+  "name": "Urja Sathi — Odisha Energy Grievances",
+  "short_name": "Urja Sathi",
+  "description": "Register and track electricity service complaints in Odisha.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5faf8",
+  "theme_color": "#f5faf8",
+  "icons": [
+    { "src": "/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
