@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.local
+*.log
+test_gridwise.db
+stage3.db
+backend/*.db
+data/uploads/*
+!data/uploads/.gitkeep
