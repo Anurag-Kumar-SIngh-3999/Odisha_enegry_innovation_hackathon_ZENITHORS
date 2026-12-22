@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: gridwise
+      POSTGRES_USER: gridwise
+      POSTGRES_PASSWORD: gridwise
+    ports:
+      - "5432:5432"
+    volumes:
+      - gridwise_postgres:/var/lib/postgresql/data
+
+volumes:
+  gridwise_postgres:
